@@ -1,4 +1,97 @@
 # ESP32 Matrix VAS Sign (64x64 HUB75)
+                                                                                                            
+   AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA   
+  AAAAAA                                                                                             AAAAAA 
+ AAAA                                                                                                  AAAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                           AAAAAAAAAAAAAA                                           AAA 
+ AAA                                     AAAAAAAAAAAAAAAAAAAAAAAAAAA                                    AAA 
+ AAA                                AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                                AAA 
+ AAA                             AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                             AAA 
+ AAA                           AAAAAAAAAAAAAAAA               AAAAAAAAAAAAAAAA                          AAA 
+ AAA                        AAAAAAAAAAAAAA                         AAAAAAAAAAAAA                        AAA 
+ AAA                      AAAAAAAAAAAA                                 AAAAAAAAAAA                      AAA 
+ AAA                     AAAAAAAAAA                                      AAAAAAAAAAA                    AAA 
+ AAA                   AAAAAAAAAA                                           AAAAAAAAA                   AAA 
+ AAA                  AAAAAAAAA                                               AAAAAAAAA                 AAA 
+ AAA                 AAAAAAAA                                                  AAAAAAAAA                AAA 
+ AAA                AAAAAAAA                                                     AAAAAAAA               AAA 
+ AAA               AAAAAAAA           AAAAAAA                   AAAAAAA           AAAAAAAA              AAA 
+ AAA              AAAAAAAA        AAAAAAAAAAAAAA             AAAAAAAAAAAAA         AAAAAAAA             AAA 
+ AAA             AAAAAAAA        AAAAAAAAAAAAAAAAA         AAAAAAAAAAAAAAAA         AAAAAAA             AAA 
+ AAA             AAAAAAA        AAAAAAA     AAAAAAA       AAAAAAA    AAAAAAA        AAAAAAAA            AAA 
+ AAA            AAAAAAAA       AAAAAA        AAAAAA      AAAAAAA      AAAAAAA        AAAAAAA            AAA 
+ AAA            AAAAAAA                      AAAAAA      AAAAAAA       AAAAAA        AAAAAAAA           AAA 
+ AAA           AAAAAAAA                    AAAAAAA       AAAAAA        AAAAAAA        AAAAAAA           AAA 
+ AAA           AAAAAAAA                AAAAAAAAAA        AAAAAA        AAAAAAA        AAAAAAA           AAA 
+ AAA           AAAAAAA                 AAAAAAAA          AAAAAA        AAAAAAA        AAAAAAA           AAA 
+ AAA           AAAAAAA                 AAAAAAAAAAA       AAAAAA        AAAAAAA        AAAAAAA           AAA 
+ AAA           AAAAAAAA                      AAAAAA      AAAAAA        AAAAAAA        AAAAAAA           AAA 
+ AAA           AAAAAAAA                       AAAAAA     AAAAAA        AAAAAAA        AAAAAAA           AAA 
+ AAA            AAAAAAA                       AAAAAAA    AAAAAAA       AAAAAAA       AAAAAAAA           AAA 
+ AAA            AAAAAAA        AAAAAA         AAAAAAA    AAAAAAA       AAAAAA        AAAAAAAA           AAA 
+ AAA             AAAAAAA       AAAAAAA       AAAAAAA      AAAAAA      AAAAAA         AAAAAAA            AAA 
+ AAA             AAAAAAAA       AAAAAAAAAAAAAAAAAAA       AAAAAAAAAAAAAAAAAA        AAAAAAA             AAA 
+ AAA              AAAAAAA        AAAAAAAAAAAAAAAAA          AAAAAAAAAAAAAA         AAAAAAAA             AAA 
+ AAA              AAAAAAAA          AAAAAAAAAAA               AAAAAAAAAA          AAAAAAAA              AAA 
+ AAA               AAAAAAAA                                                      AAAAAAAA               AAA 
+ AAA                AAAAAAAAA                                                   AAAAAAAA                AAA 
+ AAA                 AAAAAAAAA                                                AAAAAAAAA                 AAA 
+ AAA                   AAAAAAAAA                                            AAAAAAAAAA                  AAA 
+ AAA                    AAAAAAAAAA                                        AAAAAAAAAA                    AAA 
+ AAA                      AAAAAAAAAAA                                   AAAAAAAAAAA                     AAA 
+ AAA                        AAAAAAAAAAAA                             AAAAAAAAAAAA                       AAA 
+ AAA                          AAAAAAAAAAAAAA                    AAAAAAAAAAAAAAA                         AAA 
+ AAA                            AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                           AAA 
+ AAA                               AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                              AAA 
+ AAA                                   AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                                  AAA 
+ AAA                                        AAAAAAAAAAAAAAAAAAAA                                        AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA             AAAAAA                                AAAAAAA        AAA        AAAA        AAA        AAA 
+ AAA          AAAAAAAAAAAA      AAAA                AAAAAAAAAAAAA     AAAA      AAAAAA      AAAA        AAA 
+ AAA         AAAA      AAAA     AAAA              AAAAAA     AAAAAA    AAAA     AAAAAAA     AAAA        AAA 
+ AAA         AAAA       AAAA    AAAA              AAAA         AAAAA   AAAA    AAAAAAAA    AAAA         AAA 
+ AAA         AAAAAAAA           AAAA             AAAA           AAAA    AAAA   AAAA AAAA   AAAA         AAA 
+ AAA          AAAAAAAAAAAA      AAAA             AAAA           AAAAA   AAAA  AAAA   AAA   AAA          AAA 
+ AAA               AAAAAAAAA    AAAA             AAAA           AAAAA    AAA  AAAA   AAAA AAAA          AAA 
+ AAA                    AAAA    AAAA             AAAA           AAAA     AAAAAAAA    AAAA AAA           AAA 
+ AAA        AAAA        AAAA    AAAA              AAAA         AAAAA     AAAAAAAA     AAAAAAA           AAA 
+ AAA         AAAAA     AAAAA    AAAA              AAAAAA     AAAAAA       AAAAAA      AAAAAAA           AAA 
+ AAA          AAAAAAAAAAAAA     AAAAAAAAAAAAAA      AAAAAAAAAAAAA         AAAAA        AAAAA            AAA 
+ AAA             AAAAAA                                 AAAAA                                           AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA      AAAAAAAAAAA                AAAAAAA        AAAA       AAAAA       AAAA   AAAA         AAA      AAA 
+ AAA      AAAAAAAAAAAAAAA         AAAAAAAAAAAAAA     AAAA      AAAAAA      AAAA   AAAAA       AAAA      AAA 
+ AAA      AAAAA     AAAAAA      AAAAAA      AAAAA    AAAA     AAAAAAA     AAAA    AAAAAA      AAAA      AAA 
+ AAA      AAAA         AAAA    AAAAA         AAAAA   AAAAA    AAAAAAAA    AAAA    AAAAAAA     AAAA      AAA 
+ AAA      AAAA         AAAA    AAAA           AAAAA   AAAA   AAAA AAAA    AAAA    AAAAAAAA    AAAA      AAA 
+ AAA      AAAA          AAAA   AAAA           AAAAA   AAAA   AAAA  AAAA  AAAA     AAAA AAAAA  AAAA      AAA 
+ AAA      AAAA          AAAA   AAAA           AAAAA    AAAA AAAA   AAAA  AAAA     AAAA  AAAAA AAAA      AAA 
+ AAA      AAAA         AAAA    AAAA           AAAAA    AAAA AAAA    AAAAAAAA      AAAA   AAAAAAAAA      AAA 
+ AAA      AAAA         AAAA    AAAAA         AAAAA      AAAAAAA     AAAAAAAA      AAAA     AAAAAAA      AAA 
+ AAA      AAAAA      AAAAA      AAAAAA     AAAAAA       AAAAAAA      AAAAAA       AAAA      AAAAAA      AAA 
+ AAA      AAAAAAAAAAAAAAA         AAAAAAAAAAAAA          AAAAA       AAAAAA       AAAA       AAAAA      AAA 
+ AAA      AAAAAAAAAAA                AAAAAAA             AAAAA        AAAA        AAAA        AAAA      AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAA                                                                                                    AAA 
+ AAAA                                                                                                  AAAA 
+  AAAAAA                                                                                             AAAAAA 
+   AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA   
+                                                                                                            
+
 
 This firmware turns an ESP32 + 64x64 P3 HUB75 panel into a VAS-style speed sign.
 It supports live speed display, warning states, power-saving "go dark" limits, and a built-in AP web UI for configuration.
