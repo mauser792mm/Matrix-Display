@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1960" viewBox="0 0 1200 1960">
+  <defs>
+    <style>
+      .bg { fill: #f5f7fb; }
+      .card { fill: #ffffff; stroke: #d9e0ea; stroke-width: 2; }
+      .title { font: 700 46px 'Segoe UI', Arial, sans-serif; fill: #1a2a3a; }
+      .label { font: 600 28px 'Segoe UI', Arial, sans-serif; fill: #2b3d50; }
+      .txt { font: 500 26px 'Segoe UI', Arial, sans-serif; fill: #1f2d3a; }
+      .hint { font: 500 22px 'Segoe UI', Arial, sans-serif; fill: #516579; }
+      .input { fill: #ffffff; stroke: #a8b8c9; stroke-width: 2; rx: 10; }
+      .btn { fill: #1f78d1; rx: 12; }
+      .btn2 { fill: #2e7d32; rx: 12; }
+      .btn3 { fill: #c62828; rx: 12; }
+      .btnText { font: 700 28px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .mono { font: 600 24px Consolas, monospace; fill: #253647; }
+      .legend { font: 700 26px 'Segoe UI', Arial, sans-serif; fill: #213549; }
+      .check { fill: #ffffff; stroke: #8da2b8; stroke-width: 2; }
+      .checkOn { fill: #1f78d1; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="1960"/>
+  <rect class="card" x="80" y="60" width="1040" height="1840" rx="18"/>
+
+  <text class="title" x="130" y="130">Matrix VAS Settings</text>
+
+  <text class="label" x="130" y="185">Current mode:</text>
+  <text class="mono" x="420" y="185">normal</text>
+  <text class="label" x="130" y="225">Camera symbol only:</text>
+  <text class="mono" x="470" y="225">OFF</text>
+  <text class="label" x="130" y="265">Current speed:</text>
+  <text class="mono" x="420" y="265">27</text>
+  <text class="label" x="130" y="305">Speed limit:</text>
+  <text class="mono" x="420" y="305">30</text>
+  <text class="label" x="130" y="345">Amber warning starts:</text>
+  <text class="mono" x="530" y="345">2 mph below limit</text>
+  <text class="label" x="130" y="385">Radar strict parser:</text>
+  <text class="mono" x="500" y="385">ON</text>
+  <text class="label" x="130" y="425">Radar message type:</text>
+  <text class="mono" x="500" y="425">6</text>
+  <text class="label" x="130" y="465">Go dark window:</text>
+  <text class="mono" x="430" y="465">20 to 45 mph</text>
+  <text class="label" x="130" y="505">AP SSID:</text>
+  <text class="mono" x="420" y="505">Matrix-VAS</text>
+  <text class="label" x="130" y="545">AP IP:</text>
+  <text class="mono" x="420" y="545">192.168.4.1</text>
+
+  <text class="label" x="130" y="620">Speed limit (1-99):</text>
+  <rect class="input" x="130" y="638" width="220" height="58" rx="10"/>
+  <text class="txt" x="150" y="676">30</text>
+
+  <text class="label" x="130" y="740">Amber warning threshold (mph below speed limit):</text>
+  <rect class="input" x="130" y="758" width="220" height="58" rx="10"/>
+  <text class="txt" x="150" y="796">2</text>
+  <text class="hint" x="370" y="796">At or above (speed limit - this value), below-limit digits become amber.</text>
+
+  <rect class="card" x="120" y="850" width="960" height="260" rx="14"/>
+  <text class="legend" x="150" y="890">Go Dark Limits</text>
+  <text class="label" x="150" y="935">Lower limit (1-99 mph):</text>
+  <rect class="input" x="150" y="952" width="220" height="58" rx="10"/>
+  <text class="txt" x="170" y="990">20</text>
+  <text class="label" x="150" y="1038">Upper limit (1-99 mph):</text>
+  <rect class="input" x="150" y="1055" width="220" height="58" rx="10"/>
+  <text class="txt" x="170" y="1093">45</text>
+  <text class="hint" x="400" y="1093">Rule: upper must be at least 10 mph above lower.</text>
+
+  <text class="label" x="130" y="1170">Mode:</text>
+  <rect class="input" x="130" y="1188" width="420" height="58" rx="10"/>
+  <text class="txt" x="150" y="1226">Normal (Radar)</text>
+
+  <rect class="check" x="130" y="1265" width="30" height="30" rx="5"/>
+  <text class="label" x="175" y="1289">Show speed camera symbol only (ignore speed data)</text>
+
+  <rect class="card" x="120" y="1325" width="960" height="190" rx="14"/>
+  <text class="legend" x="150" y="1365">Radar Parser</text>
+  <rect class="check checkOn" x="150" y="1388" width="26" height="26" rx="4"/>
+  <text class="label" x="190" y="1409">Strict message parsing</text>
+  <text class="label" x="150" y="1460">Expected message type (1-6):</text>
+  <rect class="input" x="150" y="1475" width="220" height="50" rx="10"/>
+  <text class="txt" x="170" y="1508">6</text>
+
+  <rect class="card" x="120" y="1545" width="960" height="260" rx="14"/>
+  <text class="legend" x="150" y="1585">Wi-Fi AP</text>
+  <text class="label" x="150" y="1628">SSID:</text>
+  <rect class="input" x="150" y="1643" width="350" height="54" rx="10"/>
+  <text class="txt" x="170" y="1678">Matrix-VAS</text>
+  <text class="label" x="530" y="1628">Password:</text>
+  <rect class="input" x="530" y="1643" width="380" height="54" rx="10"/>
+  <text class="txt" x="550" y="1678">matrix123</text>
+  <text class="label" x="150" y="1738">AP IP address:</text>
+  <rect class="input" x="150" y="1753" width="280" height="54" rx="10"/>
+  <text class="txt" x="170" y="1788">192.168.4.1</text>
+
+  <rect class="btn" x="130" y="1820" width="180" height="64" rx="12"/>
+  <text class="btnText" x="180" y="1862">Save</text>
+
+  <rect class="card" x="340" y="1820" width="420" height="64" rx="12" style="fill:#ffffff;stroke:#a8b8c9;"/>
+  <text class="txt" x="360" y="1862">Radar Serial Command:  param 53 6</text>
+
+  <rect class="btn" x="780" y="1820" width="280" height="64" rx="12"/>
+  <text class="btnText" x="820" y="1862">Send to Radar</text>
+
+  <rect class="btn2" x="130" y="1896" width="340" height="52" rx="10"/>
+  <text class="btnText" x="170" y="1930" style="font-size:24px;">Apply Wi-Fi Now</text>
+
+  <rect class="btn3" x="500" y="1896" width="300" height="52" rx="10"/>
+  <text class="btnText" x="545" y="1930" style="font-size:24px;">Reboot Device</text>
+</svg>

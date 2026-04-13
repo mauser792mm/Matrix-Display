@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}
+      .box{fill:#ffffff;stroke:#1f2d3d;stroke-width:3;rx:14}
+      .title{font:700 30px 'Segoe UI',Arial,sans-serif;fill:#102235}
+      .txt{font:500 22px 'Segoe UI',Arial,sans-serif;fill:#20364d}
+      .pin{font:600 20px Consolas,monospace;fill:#0d2236}
+      .wire{stroke-width:4;fill:none}
+      .wireP{stroke:#d32f2f}
+      .wireG{stroke:#2e7d32}
+      .wireB{stroke:#1565c0}
+      .wireY{stroke:#f9a825}
+      .wireK{stroke:#212121}
+      .wireO{stroke:#ef6c00}
+      .note{font:500 20px 'Segoe UI',Arial,sans-serif;fill:#455a64}
+      .small{font:500 18px 'Segoe UI',Arial,sans-serif;fill:#546e7a}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#263238"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1200"/>
+  <text class="title" x="40" y="50">ESP32 Matrix VAS Sign - Wiring Schematic (Project Pin Map)</text>
+
+  <!-- ESP32 -->
+  <rect class="box" x="80" y="110" width="520" height="920"/>
+  <text class="title" x="110" y="155">ESP32-WROOM Dev Kit</text>
+  <text class="small" x="110" y="185">(Use common GND between all modules)</text>
+
+  <text class="pin" x="120" y="250">GPIO25  - R1</text>
+  <text class="pin" x="120" y="285">GPIO26  - G1</text>
+  <text class="pin" x="120" y="320">GPIO27  - B1</text>
+  <text class="pin" x="120" y="355">GPIO14  - R2</text>
+  <text class="pin" x="120" y="390">GPIO12  - G2</text>
+  <text class="pin" x="120" y="425">GPIO13  - B2</text>
+  <text class="pin" x="120" y="470">GPIO23  - A</text>
+  <text class="pin" x="120" y="505">GPIO19  - B</text>
+  <text class="pin" x="120" y="540">GPIO5   - C</text>
+  <text class="pin" x="120" y="575">GPIO17  - D</text>
+  <text class="pin" x="120" y="610">GPIO22  - E</text>
+  <text class="pin" x="120" y="645">GPIO4   - LAT/STB</text>
+  <text class="pin" x="120" y="680">GPIO15  - OE</text>
+  <text class="pin" x="120" y="715">GPIO16  - CLK</text>
+
+  <text class="pin" x="120" y="790">GPIO18  - Radar UART RX (from TTL TX)</text>
+  <text class="pin" x="120" y="825">GPIO21  - Radar UART TX (to TTL RX, optional)</text>
+  <text class="pin" x="120" y="860">GND     - Common Ground</text>
+  <text class="pin" x="120" y="895">5V/VIN  - Panel/Converter supply reference*</text>
+  <text class="small" x="120" y="935">*Power panel from suitable external 5V supply.</text>
+
+  <!-- HUB75 panel -->
+  <rect class="box" x="760" y="110" width="500" height="780"/>
+  <text class="title" x="790" y="155">64x64 HUB75 LED Matrix Panel</text>
+  <text class="txt" x="790" y="195">HUB75 Signal Header</text>
+
+  <text class="pin" x="790" y="250">R1, G1, B1, R2, G2, B2</text>
+  <text class="pin" x="790" y="295">A, B, C, D, E</text>
+  <text class="pin" x="790" y="340">LAT/STB, OE, CLK</text>
+  <text class="pin" x="790" y="385">GND</text>
+  <text class="pin" x="790" y="430">+5V (Panel power input)</text>
+
+  <text class="note" x="790" y="500">Map exactly:</text>
+  <text class="small" x="790" y="535">GPIO25->R1, GPIO26->G1, GPIO27->B1</text>
+  <text class="small" x="790" y="565">GPIO14->R2, GPIO12->G2, GPIO13->B2</text>
+  <text class="small" x="790" y="595">GPIO23->A, GPIO19->B, GPIO5->C</text>
+  <text class="small" x="790" y="625">GPIO17->D, GPIO22->E</text>
+  <text class="small" x="790" y="655">GPIO4->LAT, GPIO15->OE, GPIO16->CLK</text>
+
+  <!-- RS232-TTL -->
+  <rect class="box" x="760" y="930" width="500" height="240"/>
+  <text class="title" x="790" y="975">RS232-to-TTL Converter Module</text>
+  <text class="pin" x="790" y="1015">TTL TX  -> ESP32 GPIO18 (UART RX)</text>
+  <text class="pin" x="790" y="1045">TTL RX  <- ESP32 GPIO21 (UART TX, optional)</text>
+  <text class="pin" x="790" y="1075">GND     <-> ESP32 GND (common)</text>
+  <text class="pin" x="790" y="1105">VCC     -> Module rated supply</text>
+
+  <!-- Radar -->
+  <rect class="box" x="1360" y="860" width="380" height="310"/>
+  <text class="title" x="1390" y="905">ICOMS Radar Module</text>
+  <text class="pin" x="1390" y="950">RS232 TX -> Converter RS232 RX</text>
+  <text class="pin" x="1390" y="980">RS232 RX <- Converter RS232 TX</text>
+  <text class="pin" x="1390" y="1015">Power/GND per radar manual</text>
+  <text class="small" x="1390" y="1050">Configured baud in firmware: 115200</text>
+
+  <!-- Wires to panel -->
+  <path class="wire wireB" d="M600,250 C670,250 700,250 760,250"/>
+  <path class="wire wireG" d="M600,500 C670,500 700,295 760,295"/>
+  <path class="wire wireP" d="M600,715 C680,715 700,340 760,340"/>
+  <path class="wire wireK" d="M600,860 C680,860 700,385 760,385"/>
+  <path class="wire wireO" d="M600,895 C690,895 705,430 760,430"/>
+
+  <!-- Wires UART -->
+  <path class="wire wireB" d="M600,790 C680,790 700,1015 760,1015"/>
+  <path class="wire wireG" d="M600,825 C700,825 700,1045 760,1045"/>
+  <path class="wire wireK" d="M600,860 C700,860 700,1075 760,1075"/>
+
+  <!-- RS232 side -->
+  <path class="wire wireP" d="M1260,1015 C1310,1015 1330,950 1360,950" marker-end="url(#arrow)"/>
+  <path class="wire wireB" d="M1360,980 C1320,980 1305,1045 1260,1045" marker-end="url(#arrow)"/>
+
+  <text class="note" x="80" y="1085">Note: This diagram uses the exact GPIO mapping from your current firmware (main/Matrix.cpp).</text>
+</svg>
